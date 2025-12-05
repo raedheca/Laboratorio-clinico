@@ -1,0 +1,282 @@
+/* --- Importar Fuente de Google --- */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+/* --- Color y Estilos Generales --- */
+:root {
+  --primary-color: #005a9c; /* Azul */
+  --secondary-color: #00a8e8; /* Azul más claro para acentos */
+  --dark-color: #333;
+  --light-color: #f4f4f4;
+  --font-family: "Roboto", sans-serif;
+}
+
+html,
+body {
+  height: 100%; 
+  margin: 0; 
+  display: flex;
+  flex-direction: column; 
+  font-family: var(--font-family);
+  margin: 0;
+  color: var(--dark-color);
+  background-color: white;
+}
+/* --- Header y Navegación --- */
+header {
+  background-color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between; /* Clave: Alinea el logo a la izquierda y la nav a la derecha */
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  /* Contenedor para agrupar el logo y el título */
+  .logo-container {
+    display: flex;
+    align-items: center; /* Centra verticalmente la imagen y el texto */
+    gap: 15px; /* Añade un espacio entre la imagen y el texto */
+  }
+
+  /* Estilos para el título H1 que está junto al logo */
+  .logo-container h1 {
+    font-size: 1.5em; /* Ajusta el tamaño del texto */
+    color: var(--dark-color);
+    margin: 0; /* Quita el margen por defecto del h1 */
+  }
+}
+
+.logo {
+  height: 100px; 
+}
+
+nav a {
+  color: var(--primary-color); 
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1em;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 60vh;
+  color: white;
+  background: linear-gradient(rgba(0, 90, 156, 0.7), rgba(0, 40, 70, 0.7)),
+    url("https://images.pexels.com/photos/4226256/pexels-photo-4226256.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1")
+      no-repeat center center/cover;
+}
+
+.hero-section h2 {
+  font-size: 2.5em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+main {
+  padding: 40px;
+  text-align: center;
+  flex: 1;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  text-align: left;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.about-text {
+  flex: 1;
+}
+.about-image {
+  flex: 1;
+}
+.about-image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+footer {
+  background-color: var(--dark-color);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.pacientes-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.paciente-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s;
+}
+
+.paciente-card:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.paciente-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.paciente-nombre {
+  color: var(--primary-color);
+  font-size: 1.2em;
+  font-weight: bold;
+  margin: 0;
+}
+
+.titular-badge {
+  background-color: var(--secondary-color);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+.paciente-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-label {
+  font-weight: bold;
+  color: var(--dark-color);
+  font-size: 0.9em;
+}
+
+.info-value {
+  color: #666;
+}
+
+.form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: var(--dark-color);
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 5px rgba(0, 90, 156, 0.3);
+}
+
+.btn {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #004080;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+}
+
+.btn-secondary:hover {
+  background-color: #545b62;
+}
+
+.mensaje {
+  padding: 15px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.mensaje-exito {
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  color: #155724;
+}
+
+.mensaje-error {
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  color: #721c24;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+  .pacientes-container {
+    padding: 10px;
+  }
+
+  .paciente-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .form-container {
+    margin: 10px;
+    padding: 20px;
+  }
+}

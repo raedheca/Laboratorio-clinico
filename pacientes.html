@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacientes - Laboratorio Clínico</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="logo.webp" alt="Logo Laboratorio Clínico Central" class="logo">
+            <h1>Laboratorio Clínico Central</h1>
+        </div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="pacientes.html">Pacientes</a>
+            <a href="nuevo-paciente.html">Nuevo Paciente</a>
+            <a href="acerca.html">Acerca de</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="pacientes-container">
+            <h2>Miembros del Grupo Familiar</h2>
+            <div id="mensaje-estado"></div>
+            <div id="pacientes-lista" class="loading">
+                <p>Cargando pacientes...</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Laboratorio Clínico Central. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/pacientes.js"></script>
+</body>
+</html>
